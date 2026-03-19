@@ -1,0 +1,91 @@
+{
+  "HomePage": {
+    "greeting": "Merhaba, ben",
+    "title": "[Adınız Soyadınız]",
+    "description": "Temiz mimari (clean architecture) ve yüksek performans prensiplerini merkeze alarak, ölçeklenebilir ve modern web uygulamaları inşa eden bir Full-Stack Geliştiriciyim. Geliştirme süreçlerimde salt çalışan bir kod yazmanın ötesine geçerek, sistemin ölçülebilir verimliliğine odaklanıyorum. Özellikle ileri düzey kod optimizasyonu ve rate limiting konusundaki mimari yetkinliklerim sayesinde, saniyede binlerce isteği stabil şekilde yöneten altyapılar tasarlıyorum. Sağlam veritabanı mimarileri (SQL) ve RESTful API optimizasyonları ile sunucu yanıt sürelerini %40'a varan oranlarda düşürürken, TDD ve SOLID prensiplerine bağlı kalarak güvenilir kod üretiyorum. En büyük motivasyonum; dâhil olduğum projenin vizyonuna doğrudan değer katmaktır.",
+    "primaryBtn": "Projelerimi İncele",
+    "secondaryBtn": "İletişime Geç",
+    "techStack": "Kullandığım Teknolojiler",
+    "downloadCV": "Özgeçmişimi İndir"
+  },
+  "FeaturedSection": {
+    "projectsTitle": "Öne Çıkan Projeler",
+    "docsTitle": "Kritik Belgeler",
+    "viewDetails": "Detayları İncele"
+  },
+  "Navbar": {
+    "projects": "Projeler",
+    "documents": "Sertifikalar",
+    "media": "İçerikler"
+  },
+  "MediaSection": {
+    "githubTitle": "Son GitHub Aktiviteleri",
+    "youtubeTitle": "Son İçerikler",
+    "watchVideo": "Videoyu İzle",
+    "viewRepo": "Kodu İncele"
+  },
+  "Footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "builtWith": "Next.js ve Tailwind CSS ile inşa edilmiştir."
+  },
+  "Contact": {
+    "title": "İletişime Geç",
+    "description": "Yeni projeler, işbirlikleri veya sadece merhaba demek için iletişime geçebilirsiniz. En kısa sürede dönüş yapacağım.",
+    "namePlaceholder": "Adınız",
+    "emailPlaceholder": "E-posta Adresiniz",
+    "messagePlaceholder": "Mesajınız...",
+    "sendBtn": "Mesajı Gönder",
+    "sending": "Gönderiliyor...",
+    "success": "Mesajınız başarıyla gönderildi! Teşekkürler.",
+    "error": "Bir hata oluştu. Lütfen daha sonra tekrar deneyin."
+  },
+  "Terminal": {
+    "welcome": "DevPortfolio Terminal v1.0.0. Kullanılabilir komutları görmek için 'help' yazın.",
+    "help": "Komutlar: help, about, projects, contact, theme, clear, sudo",
+    "about": "Neden Ben? sayfasına yönlendiriliyorsunuz...",
+    "projects": "Projeler bölümüne gidiliyor...",
+    "contact": "İletişim bölümüne gidiliyor...",
+    "themeChange": "Tema başarıyla '{newTheme}' olarak değiştirildi.",
+    "sudo": "Güzel deneme. Bu eylem sunucu loglarına kaydedildi :)",
+    "notFound": "Komut bulunamadı: {cmd}. Komut listesi için 'help' yazın."
+  },
+  "AboutPage": {
+    "title": "Neden Ben?",
+    "profile": {
+      "phone": "Telefon",
+      "dob": "Doğum Tarihi",
+      "location": "Konum"
+    },
+   "goals": {
+      "lifeTitle": "🌍 Lorem Ipsum Dolor",
+      "lifeDesc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.",
+      "careerTitle": "🚀 Consectetur Adipiscing",
+      "careerDesc": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt."
+    },
+    "engineering": {
+      "title": "📊 Sed Ut Perspiciatis Unde",
+      "subtitle": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.",
+      "metric1Title": "Lorem Ipsum & 10.000+ Sit Amet",
+      "metric1Desc": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam.",
+      "metric2Title": "Adipisci Velit & Aliquam Quaerat",
+      "metric2Desc": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit.",
+      "metric3Title": "Voluptate Velit Esse Quam",
+      "metric3Desc": "Nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis.",
+      "metric4Title": "Praesentium Voluptatum Deleniti",
+      "metric4Desc": "Corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga."
+    }
+  },
+  "FreelanceSection": {
+    "badge": "Müsait",
+    "title": "Global Freelance & Uzaktan Çalışma",
+    "description": "[Freelance Platform 1] ve [Freelance Platform 2] üzerinden dünya çapındaki müşteriler için karmaşık web mimarileri ve Full-Stack çözümler geliştiriyorum. Remote projeleriniz için işbirliğine hazırım.",
+    "upworkBtn": "[Platform 1] Profilim",
+    "bionlukBtn": "[Platform 2] Profilim"
+  },
+  "SEO": {
+    "defaultTitle": "Geliştirici Portfolyosu | [İsim Soyisim]",
+    "titleTemplate": "%s | [İsim Soyisim]",
+    "description": "Modern web teknolojileriyle inşa edilmiş profesyonel Full-Stack Geliştirici portfolyosu. Projelerim, yeteneklerim ve deneyimlerim.",
+    "keywords": "yazılım geliştirici, portfolyo, next.js, react, typescript, full-stack, [anahtar_kelime1]"
+  }
+}

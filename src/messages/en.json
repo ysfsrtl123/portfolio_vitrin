@@ -1,0 +1,91 @@
+{
+  "HomePage": {
+    "greeting": "Hello, I am",
+    "title": "[Your Name]",
+    "description": "I am a full-stack developer focused on building scalable web applications with clean architecture and advanced code optimization. I provide end-to-end solutions, from robust database management to high-performance front-end development using Next.js. My primary career objective is to relocate to [Target Country] and contribute directly to your project's success. I am fully prepared to manage all relocation and visa procedures independently.",
+    "primaryBtn": "View Projects",
+    "secondaryBtn": "Contact Me",
+    "techStack": "Tech Stack",
+    "downloadCV": "Download Resume"
+  },
+  "FeaturedSection": {
+    "projectsTitle": "Featured Projects",
+    "docsTitle": "Key Documents",
+    "viewDetails": "View Details"
+  },
+  "Navbar": {
+    "projects": "Projects",
+    "documents": "Certificates",
+    "media": "Media"
+  },
+  "MediaSection": {
+    "githubTitle": "Latest GitHub Activity",
+    "youtubeTitle": "Latest Content",
+    "watchVideo": "Watch Video",
+    "viewRepo": "View Code"
+  },
+  "Footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js and Tailwind CSS."
+  },
+  "Contact": {
+    "title": "Get In Touch",
+    "description": "Feel free to reach out for new projects, collaborations, or just to say hi. I'll get back to you as soon as possible.",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "messagePlaceholder": "Your Message...",
+    "sendBtn": "Send Message",
+    "sending": "Sending...",
+    "success": "Your message has been sent successfully! Thank you.",
+    "error": "An error occurred. Please try again later."
+  },
+  "Terminal": {
+    "welcome": "DevPortfolio Terminal v1.0.0. Type 'help' to see available commands.",
+    "help": "Commands: help, about, projects, contact, theme, clear, sudo",
+    "about": "Navigating to Why Me? page...",
+    "projects": "Navigating to projects section...",
+    "contact": "Navigating to contact section...",
+    "themeChange": "Theme successfully changed to '{newTheme}'.",
+    "sudo": "Nice try. This incident will be reported :)",
+    "notFound": "Command not found: {cmd}. Type 'help' for a list of commands."
+  },
+  "AboutPage": {
+    "title": "Why Me?",
+    "profile": {
+      "phone": "Phone",
+      "dob": "Date of Birth",
+      "location": "Location"
+    },
+    "goals": {
+      "lifeTitle": "🌍 Lorem Ipsum Dolor",
+      "lifeDesc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.",
+      "careerTitle": "🚀 Consectetur Adipiscing",
+      "careerDesc": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt."
+    },
+    "engineering": {
+      "title": "📊 Sed Ut Perspiciatis Unde",
+      "subtitle": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.",
+      "metric1Title": "Lorem Ipsum & 10.000+ Sit Amet",
+      "metric1Desc": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam.",
+      "metric2Title": "Adipisci Velit & Aliquam Quaerat",
+      "metric2Desc": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit.",
+      "metric3Title": "Voluptate Velit Esse Quam",
+      "metric3Desc": "Nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis.",
+      "metric4Title": "Praesentium Voluptatum Deleniti",
+      "metric4Desc": "Corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga."
+    }
+  },
+  "FreelanceSection": {
+    "badge": "Available for Work",
+    "title": "Global Freelance & Remote Work",
+    "description": "I develop complex web architectures, API integrations, and Full-Stack solutions for clients worldwide via [Freelance Platform 1] and [Freelance Platform 2]. I am open to collaboration for remote projects.",
+    "upworkBtn": "My [Platform 1] Profile",
+    "bionlukBtn": "My [Platform 2] Profile"
+  },
+  "SEO": {
+    "defaultTitle": "Developer Portfolio | [Full Name]",
+    "titleTemplate": "%s | [Full Name]",
+    "description": "Professional Full-Stack Developer portfolio built with modern web technologies. Showcase of my projects, skills, and experience.",
+    "keywords": "software developer, portfolio, next.js, react, typescript, full-stack, [keyword1]"
+  }
+}

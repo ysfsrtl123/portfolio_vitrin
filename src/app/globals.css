@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Tailwind v4 için manuel dark mode aktifleştirme kodu */
+@custom-variant dark (&:is(.dark *));
